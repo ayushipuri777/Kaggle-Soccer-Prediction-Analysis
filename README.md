@@ -4,7 +4,7 @@
 
 The first part aims to parse data from multiple websites : games, teams, players, etc.  
 To collect data about a team and dump a json file (must have created a ``./teams`` folder) :
-``python3 dumper.py team_name`` 
+parsing soccer ways.ipynb 
 
 ## Second Part - Data Analysis
 
